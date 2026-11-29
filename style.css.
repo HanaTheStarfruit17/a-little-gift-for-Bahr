@@ -1,0 +1,161 @@
+/* GENERAL */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(
+        180deg,
+        #09051b,
+        #17102f,
+        #25143b
+    );
+    color: #f5eaff;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* STAR BACKGROUND */
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 70% 60%, white, transparent),
+        radial-gradient(1px 1px at 40% 80%, white, transparent),
+        radial-gradient(2px 2px at 90% 15%, white, transparent);
+    background-size: 250px 250px;
+    animation: twinkle 4s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.3; }
+    to { opacity: 1; }
+}
+
+/* MAIN CONTENT */
+section {
+    min-height: 100vh;
+    padding: 90px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    color: #e8caff;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.8;
+    margin: 12px auto;
+}
+
+button {
+    background: #a77bd3;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 15px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c49ce9;
+    transform: translateY(-3px);
+}
+
+/* MOON */
+.moon {
+    font-size: 65px;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* LETTER */
+.envelope {
+    font-size: 75px;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+.envelope:hover {
+    transform: scale(1.12);
+}
+
+.letter {
+    display: none;
+    max-width: 550px;
+    padding: 30px;
+    margin: 20px;
+    background: #f4e8d9;
+    color: #392747;
+    border-radius: 12px;
+    line-height: 1.9;
+    animation: appear 1s ease;
+}
+
+.letter.show {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RECIPE */
+.recipe-card {
+    max-width: 500px;
+    width: 100%;
+    padding: 25px;
+    margin: 15px;
+    border: 1px solid #74568f;
+    background: rgba(255,255,255,0.06);
+    border-radius: 18px;
+}
+
+.recipe-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.recipe-details {
+    display: none;
+    text-align: left;
+}
+
+.recipe-details.show {
+    display: block;
+}
+
+footer {
+    padding: 35px;
+    color: #bba8d0;
+}
