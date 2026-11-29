@@ -154,6 +154,92 @@ button:hover {
 .recipe-details.show {
     display: block;
 }
+/* PAGE TRANSITIONS */
+.page {
+    transition: opacity 0.5s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* DECORATIONS */
+.decorations {
+    position: relative;
+    margin: 25px auto;
+    min-height: 130px;
+}
+
+.ribbon {
+    position: absolute;
+    font-size: 35px;
+}
+
+.ribbon-one {
+    left: 10%;
+    top: 0;
+}
+
+.ribbon-two {
+    right: 10%;
+    top: 15px;
+}
+
+.ribbon-three {
+    left: 45%;
+    top: 75px;
+}
+
+.birthday-cake {
+    font-size: 85px;
+}
+
+.candles {
+    font-size: 25px;
+    margin-top: -15px;
+}
+
+/* GIFT BOX */
+#gift-box {
+    cursor: pointer;
+    margin: 30px;
+    transition: transform 0.4s;
+}
+
+#gift-box:hover {
+    transform: scale(1.1);
+}
+
+.gift-emoji {
+    font-size: 110px;
+}
+
+/* LETTER */
+.letter {
+    max-width: 550px;
+    padding: 30px;
+    margin: 20px auto;
+    background: #f4e8d9;
+    color: #392747;
+    border-radius: 15px;
+    line-height: 1.9;
+    animation: appear 1s ease;
+}
+
+.letter h2 {
+    margin-bottom: 20px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
 footer {
     padding: 35px;
