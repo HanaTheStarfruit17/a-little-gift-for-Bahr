@@ -550,7 +550,7 @@ footer {
         grid-template-columns: 1fr;
     }
 }
-/* RECIPE PAGE */
+/* INDONESIAN KITCHEN RECIPE PAGE */
 
 .kitchen-header {
     text-align: center;
@@ -663,7 +663,14 @@ footer {
     line-height: 1.8;
 }
 
-/* RECIPE MOBILE LAYOUT */
+.kitchen-ending {
+    text-align: center;
+    color: #e8c9ff;
+    padding: 10px 20px 35px;
+    font-style: italic;
+}
+
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 700px) {
     .kitchen-header h1 {
