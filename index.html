@@ -11,33 +11,83 @@
 
     <div class="stars"></div>
 
-    <div class="decorations">
-    <span class="ribbon ribbon-one">🎀</span>
-    <span class="ribbon ribbon-two">🎀</span>
-    <span class="ribbon ribbon-three">🎀</span>
+    <!-- HALAMAN PEMBUKA -->
+    <section id="home" class="page">
+        <div class="moon">🌙</div>
 
-    <div class="birthday-cake">
-        🎂
-        <div class="candles">🕯️ 🕯️ 🕯️</div>
-    </div>
-</div>
-    
-    <h1>Happy Birthday, Bahar! 🌙</h1>
+        <h1>Happy Birthday, Bahar!</h1>
+        <p>A little corner of the internet, made just for you.</p>
 
-    <p>A little corner of the internet, made just for you.</p>
+        <div class="decorations">
+            <span class="ribbon ribbon-one">🎀</span>
+            <span class="ribbon ribbon-two">🎀</span>
+            <span class="ribbon ribbon-three">🎀</span>
+            <div class="birthday-cake">🎂</div>
+            <div class="candles">🕯️ 🕯️ 🕯️</div>
+        </div>
 
-    <button onclick="openGift()">Open Your Gift</button>
+        <button onclick="startGift()">Open Your Gift</button>
+    </section>
 
-<p id="gift-message" style="display: none;">
-    Surprise! Happy birthday, Bahar! 🌙
-    I hope your wishes come true.
-</p>
 
-<script>
-    function openGift() {
-        document.getElementById("gift-message").style.display = "block";
-    }
-</script>
+    <!-- HALAMAN HADIAH -->
+    <section id="gift" class="page hidden">
+
+        <h1>A Little Surprise For You</h1>
+        <p>Something special is waiting inside...</p>
+
+        <div id="gift-box" onclick="openLetter()">
+            <div class="gift-emoji">🎁</div>
+            <p>Click to open your gift</p>
+        </div>
+
+        <!-- SURAT ULANG TAHUN -->
+        <div id="birthday-letter" class="letter hidden">
+            <h2>Dear Bahar, 🌙</h2>
+
+            <p>
+                Happy Birthday!
+            </p>
+
+            <p>
+                I made this little corner of the internet
+                just for you. I hope this new chapter of
+                your life brings you happiness, wonderful
+                experiences, and beautiful memories.
+            </p>
+
+            <p>
+                May your wishes find their way to you,
+                even the ones you haven't put into words yet.
+            </p>
+
+            <p>
+                With warm wishes,<br>
+                Hana 💜
+            </p>
+
+            <button onclick="showRecipes()">
+                Explore Indonesian Kitchen 🍜
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- BAGIAN RESEP -->
+    <section id="recipes" class="page hidden">
+        <h1>Welcome to Indonesian Kitchen! 🇮🇩</h1>
+        <p>A little taste of Indonesia, prepared with love.</p>
+
+        <div class="recipe-card">
+            <h2>Coming Soon...</h2>
+            <p>Some delicious Indonesian recipes are waiting for you!</p>
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
 
 </body>
 </html>
