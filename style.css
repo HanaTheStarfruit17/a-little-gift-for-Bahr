@@ -42,7 +42,7 @@ body {
         radial-gradient(1px 1px at 40% 80%, white, transparent),
         radial-gradient(2px 2px at 90% 15%, white, transparent);
     background-size: 250px 250px;
-    animation: twinkle 4s infinite alternate;
+    animation: twinkle 7s infinite alternate;
 }
 
 @keyframes twinkle {
@@ -112,8 +112,8 @@ button:hover {
 ================================= */
 
 .moon {
-    font-size: 65px;
-    animation: float 4s ease-in-out infinite;
+    font-size: 85px;
+    animation: float 5s ease-in-out infinite;
 }
 
 @keyframes float {
@@ -140,23 +140,23 @@ button:hover {
 
 .ribbon {
     position: absolute;
-    font-size: 35px;
+    font-size: 30px;
     animation: float 3s ease-in-out infinite;
 }
 
 .ribbon-one {
-    left: 10%;
+    left: 20%;
     top: 0;
 }
 
 .ribbon-two {
-    right: 10%;
+    right: 20%;
     top: 15px;
     animation-delay: 0.5s;
 }
 
 .ribbon-three {
-    left: 45%;
+    left: 55%;
     top: 75px;
     animation-delay: 1s;
 }
