@@ -323,35 +323,100 @@ footer {
     margin-bottom: 15px;
 }
 
+/* THE SPICE SECTION */
+
+.kitchen-intro {
+    margin: 40px auto;
+    max-width: 1100px;
+    text-align: center;
+    padding: 20px;
+}
+
+.kitchen-intro h2 {
+    color: #e8c9ff;
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.kitchen-intro > p {
+    color: #eee0ff;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
 .spice-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
     margin-top: 25px;
 }
 
 .spice-item {
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
     padding: 15px;
-    background: rgba(255,255,255,0.05);
-    border-radius: 15px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
 }
 
 .spice-item img {
     width: 100%;
-    height: 150px;
+    height: 190px;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 13px;
+    display: block;
+    margin-bottom: 15px;
 }
 
 .spice-item h3 {
-    color: #d7b1f5;
-    margin-top: 12px;
+    color: #f1d7ff;
+    font-size: 1.1rem;
+    margin: 10px 0;
 }
 
 .spice-item p {
-    font-size: 14px;
+    color: #eee0ff;
+    font-size: 0.9rem;
+    line-height: 1.6;
 }
 
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+    .spice-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .spice-item {
+        padding: 10px;
+    }
+
+    .spice-item img {
+        height: 135px;
+    }
+
+    .spice-item h3 {
+        font-size: 0.95rem;
+    }
+
+    .spice-item p {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .spice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .spice-item img {
+        height: 190px;
+    }
+}
 .principle-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
