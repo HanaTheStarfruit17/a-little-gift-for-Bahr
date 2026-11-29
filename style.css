@@ -162,7 +162,7 @@ button:hover {
 }
 
 .birthday-cake {
-    font-size: 85px;
+    font-size: 95px;
 }
 
 .candles {
@@ -286,8 +286,202 @@ footer {
     .gift-emoji {
         font-size: 90px;
     }
+   
 
     .birthday-cake {
         font-size: 75px;
+    }
+}
+/* =================================
+   INDONESIAN KITCHEN
+================================= */
+
+.kitchen-header {
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.kitchen-label {
+    color: #c49ce9;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.kitchen-intro {
+    width: 100%;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 30px;
+    border: 1px solid #74568f;
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+}
+
+.kitchen-intro h2,
+.dish-heading h2 {
+    color: #e8caff;
+    margin-bottom: 15px;
+}
+
+.spice-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.spice-item {
+    padding: 15px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+}
+
+.spice-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.spice-item h3 {
+    color: #d7b1f5;
+    margin-top: 12px;
+}
+
+.spice-item p {
+    font-size: 14px;
+}
+
+.principle-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+    text-align: left;
+}
+
+.principle-item {
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border-left: 3px solid #a77bd3;
+    border-radius: 10px;
+}
+
+.principle-item h3 {
+    color: #d7b1f5;
+    margin-bottom: 8px;
+}
+
+.principle-item p {
+    font-size: 14px;
+}
+
+.dish-heading {
+    margin: 60px auto 25px;
+}
+
+.recipe-card {
+    width: 100%;
+    max-width: 1000px;
+    padding: 28px;
+    margin: 30px auto;
+    border: 1px solid #74568f;
+    background: rgba(255,255,255,0.07);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.recipe-card h2 {
+    color: #e8caff;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.dish-origin {
+    color: #c49ce9;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.dish-photo {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: 320px;
+    object-fit: cover;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+.dish-description {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+.recipe-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 25px;
+    text-align: left;
+    margin-top: 30px;
+}
+
+.recipe-layout > div {
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+}
+
+.recipe-layout h3 {
+    color: #d7b1f5;
+    margin-bottom: 15px;
+}
+
+.recipe-layout ul,
+.recipe-layout ol {
+    padding-left: 22px;
+    line-height: 1.9;
+}
+
+.recipe-layout li {
+    margin-bottom: 7px;
+}
+
+.kitchen-ending {
+    margin: 45px auto;
+    color: #d7b1f5;
+    font-style: italic;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .spice-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .principle-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recipe-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .dish-photo {
+        height: 230px;
+    }
+
+    .recipe-card,
+    .kitchen-intro {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 400px) {
+    .spice-grid {
+        grid-template-columns: 1fr;
     }
 }
