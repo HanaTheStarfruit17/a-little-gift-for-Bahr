@@ -11,11 +11,16 @@
 
     <div class="stars"></div>
 
-    <!-- HALAMAN PEMBUKA -->
+    <!-- =================================
+         1. OPENING PAGE
+    ================================== -->
+
     <section id="home" class="page">
+
         <div class="moon">🌙</div>
 
         <h1>Happy Birthday, Bahr!</h1>
+
         <p>A little corner of the internet, made just for you.</p>
 
         <div class="decorations">
@@ -27,13 +32,18 @@
         </div>
 
         <button onclick="startGift()">Open Your Gift</button>
+
     </section>
 
 
-    <!-- HALAMAN HADIAH -->
+    <!-- =================================
+         2. GIFT AND BIRTHDAY LETTER
+    ================================== -->
+
     <section id="gift" class="page hidden">
 
         <h1>A Little Surprise For You</h1>
+
         <p>Something special is waiting inside...</p>
 
         <div id="gift-box" onclick="openLetter()">
@@ -41,13 +51,11 @@
             <p>Click to open your gift</p>
         </div>
 
-        <!-- SURAT ULANG TAHUN -->
         <div id="birthday-letter" class="letter hidden">
+
             <h2>Dear Bahr, 🌙</h2>
 
-            <p>
-                Happy Birthday!
-            </p>
+            <p>Happy Birthday!</p>
 
             <p>
                 I made this little corner of the internet
@@ -69,400 +77,524 @@
             <button onclick="showRecipes()">
                 Explore Indonesian Kitchen 🍜
             </button>
+
         </div>
 
     </section>
 
 
-    <!-- BAGIAN RESEP -->
-    <!-- INDONESIAN KITCHEN -->
-<section id="recipes" class="page hidden">
+    <!-- =================================
+         3. INDONESIAN KITCHEN
+    ================================== -->
 
-    <div class="kitchen-header">
-        <p class="kitchen-label">A LITTLE TASTE OF INDONESIA</p>
-        <h1>Indonesian Kitchen 🇮🇩</h1>
-        <p>Discover the flavors, spices, and traditions of Indonesian cuisine.</p>
-    </div>
+    <section id="recipes" class="page hidden">
 
-    <!-- THE SPICE -->
-    <section class="kitchen-intro" id="the-spice">
-    <h2>🌿The Spice 🌶️</h2>
-    <p>
-        Indonesian cuisine is known for its rich and aromatic spices.
-        These ingredients create the distinctive flavors found in
-        many traditional dishes.
-    </p>
+        <!-- KITCHEN HEADER -->
 
-    <div class="spice-grid">
+        <div class="kitchen-header">
 
-        <div class="spice-item">
-            <img src="images/shallots&garlic.jpg"
-                 alt="Shallots and Garlic">
-            <h3>Shallots & Garlic</h3>
-            <p>Aromatic ingredients that form the foundation of many Indonesian spice pastes.</p>
-        </div>
+            <p class="kitchen-label">
+                A LITTLE TASTE OF INDONESIA
+            </p>
 
-        <div class="spice-item">
-            <img src="images/turmeric&ginger.jpg"
-                 alt="Turmeric and Ginger">
-            <h3>Turmeric & Ginger</h3>
-            <p>Give dishes warm aromas, earthy flavors, and a beautiful golden color.</p>
-        </div>
+            <h1>Indonesian Kitchen 🇮🇩</h1>
 
-        <div class="spice-item">
-            <img src="images/galangal&lemongrass.jpg"
-                 alt="Galangal and Lemongrass">
-            <h3>Galangal & Lemongrass</h3>
-            <p>Add fresh, citrusy, and distinctive aromas to Indonesian cooking.</p>
-        </div>
-
-        <div class="spice-item">
-            <img src="images/chilies.jpg"
-                 alt="Indonesian Chilies">
-            <h3>Chilies</h3>
-            <p>Bring heat, color, and bold flavor to many Indonesian dishes.</p>
-        </div>
-
-        <div class="spice-item">
-            <img src="images/coriander&cumin.jpg"
-                 alt="Coriander and Cumin">
-            <h3>Coriander & Cumin</h3>
-            <p>Provide warm, earthy, and slightly nutty notes to spice blends.</p>
-        </div>
-
-        <div class="spice-item">
-            <img src="images/kaffir-lime-leaves.jpg"
-                 alt="Kaffir Lime Leaves">
-            <h3>Makrut Lime Leaves</h3>
-            <p>Add a fresh citrus fragrance to soups, curries, and slow-cooked dishes.</p>
-        </div>
-
-    </div>
-</section>
-    <!-- BASIC PRINCIPLES -->
-    <div class="kitchen-intro">
-        <h2>Basic Principles of Indonesian Cooking 🍳</h2>
-        <p>
-            Understanding a few basic techniques helps explain
-            why Indonesian food has such complex flavors.
-        </p>
-
-        <div class="principle-grid">
-
-            <div class="principle-item">
-                <h3>1. Bumbu Halus</h3>
-                <p>
-                    A mixture of ground spices, usually made with
-                    a mortar and pestle or a blender.
-                </p>
-            </div>
-
-            <div class="principle-item">
-                <h3>2. Sautéing the Spices</h3>
-                <p>
-                    Ground spices are cooked in oil until fragrant
-                    and properly cooked.
-                </p>
-            </div>
-
-            <div class="principle-item">
-                <h3>3. Layering Flavors</h3>
-                <p>
-                    Ingredients are added in stages so their
-                    flavors can develop and combine.
-                </p>
-            </div>
-
-            <div class="principle-item">
-                <h3>4. Slow Cooking</h3>
-                <p>
-                    Some dishes are simmered slowly to soften
-                    the meat and allow the spices to penetrate.
-                </p>
-            </div>
-
-            <div class="principle-item">
-                <h3>5. Balancing Flavors</h3>
-                <p>
-                    Sweet, salty, sour, spicy, and savory flavors
-                    are balanced to create a harmonious dish.
-                </p>
-            </div>
+            <p>
+                Discover the flavors, spices, and traditions
+                of Indonesian cuisine.
+            </p>
 
         </div>
-    </div>
 
-    <!-- DISH COLLECTION -->
-  <section id="recipes" class="page hidden">
 
-    <!-- KITCHEN HEADER -->
-    <div class="kitchen-header">
-        <h1>Indonesian Kitchen 🍜</h1>
-        <p>A little taste of Indonesia, prepared with love.</p>
-    </div>
+        <!-- =================================
+             4. THE SPICE
+        ================================== -->
 
-    <!-- RECIPE INTRODUCTION -->
-    <div class="recipe-intro">
-        <h2>Discover Indonesian Flavors</h2>
-        <p>
-            Indonesian food is rich in spices, textures, and traditions.
-            Every dish tells a story about its region and culture.
-            Here are six beloved dishes you can explore and try!
-        </p>
-    </div>
+        <section class="kitchen-intro" id="the-spice">
 
-    <div class="recipe-list">
+            <h2>🌿 The Spice 🌶️</h2>
 
-        <!-- 1. MIE ACEH -->
-        <article class="recipe-card">
-            <h2>1. Mie Aceh</h2>
-            <p class="dish-origin">Aceh, Sumatra</p>
+            <p>
+                Indonesian cuisine is known for its rich and
+                aromatic spices. These ingredients create the
+                distinctive flavors found in many traditional dishes.
+            </p>
 
-            <div class="recipe-layout">
-                <img class="dish-photo" src="images/mie-aceh.jpg" alt="Mie Aceh">
+            <div class="spice-grid">
 
-                <div class="recipe-content">
+                <div class="spice-item">
+                    <img src="images/shallots&garlic.jpg"
+                         alt="Shallots and Garlic">
+
+                    <h3>Shallots & Garlic</h3>
+
                     <p>
-                        A spicy noodle dish cooked with aromatic Acehnese spices.
-                        It can be served fried or with a rich curry-like broth.
+                        Aromatic ingredients that form the foundation
+                        of many Indonesian spice pastes.
                     </p>
-
-                    <h3>Ingredients</h3>
-                    <ul>
-                        <li>250 g yellow noodles</li>
-                        <li>150 g beef or chicken, sliced</li>
-                        <li>3 shallots and 2 garlic cloves</li>
-                        <li>2 red chilies</li>
-                        <li>1 tsp curry powder</li>
-                        <li>1 tomato, sliced</li>
-                        <li>Soy sauce, salt, and cooking oil</li>
-                        <li>Cabbage and bean sprouts</li>
-                    </ul>
-
-                    <h3>Cooking Instructions</h3>
-                    <ol>
-                        <li>Blend shallots, garlic, and chilies into a spice paste.</li>
-                        <li>Sauté the paste until fragrant, then add curry powder.</li>
-                        <li>Add the meat and cook until tender.</li>
-                        <li>Add tomatoes and vegetables.</li>
-                        <li>Add noodles and season with soy sauce and salt.</li>
-                        <li>Stir-fry until everything is well combined, then serve.</li>
-                    </ol>
                 </div>
-            </div>
-        </article>
 
-        <!-- 2. BEEF RENDANG -->
-        <article class="recipe-card">
-            <h2>2. Beef Rendang</h2>
-            <p class="dish-origin">West Sumatra</p>
 
-            <div class="recipe-layout">
-                <img class="dish-photo" src="images/rendang.jpg" alt="Beef Rendang">
+                <div class="spice-item">
+                    <img src="images/turmeric&ginger.jpg"
+                         alt="Turmeric and Ginger">
 
-                <div class="recipe-content">
+                    <h3>Turmeric & Ginger</h3>
+
                     <p>
-                        A famous Minangkabau dish made by slowly cooking beef
-                        in coconut milk and a rich mixture of spices.
+                        Give dishes warm aromas, earthy flavors,
+                        and a beautiful golden color.
                     </p>
-
-                    <h3>Ingredients</h3>
-                    <ul>
-                        <li>500 g beef, cut into chunks</li>
-                        <li>500 ml coconut milk</li>
-                        <li>5 shallots and 3 garlic cloves</li>
-                        <li>4 red chilies</li>
-                        <li>1 piece of galangal</li>
-                        <li>2 stalks of lemongrass</li>
-                        <li>Turmeric, ginger, and coriander</li>
-                        <li>Makrut lime leaves</li>
-                        <li>Salt to taste</li>
-                    </ul>
-
-                    <h3>Cooking Instructions</h3>
-                    <ol>
-                        <li>Blend shallots, garlic, chilies, turmeric, ginger, and coriander.</li>
-                        <li>Sauté the spice paste until fragrant.</li>
-                        <li>Add beef, coconut milk, lemongrass, galangal, and lime leaves.</li>
-                        <li>Cook over low heat while stirring occasionally.</li>
-                        <li>Continue cooking until the sauce thickens and the beef becomes tender.</li>
-                        <li>Cook until the spices coat the beef and the color becomes dark brown.</li>
-                    </ol>
                 </div>
-            </div>
-        </article>
 
-        <!-- 3. DENDENG BATOKOK -->
-        <article class="recipe-card">
-            <h2>3. Dendeng Batokok</h2>
-            <p class="dish-origin">West Sumatra</p>
 
-            <div class="recipe-layout">
-                <img class="dish-photo" src="images/dendeng-batokok.jpg" alt="Dendeng Batokok">
+                <div class="spice-item">
+                    <img src="images/galangal&lemongrass.jpg"
+                         alt="Galangal and Lemongrass">
 
-                <div class="recipe-content">
+                    <h3>Galangal & Lemongrass</h3>
+
                     <p>
-                        Thin slices of beef that are boiled, flattened,
-                        and fried, then served with a spicy chili topping.
+                        Add fresh, citrusy, and distinctive aromas
+                        to Indonesian cooking.
                     </p>
-
-                    <h3>Ingredients</h3>
-                    <ul>
-                        <li>400 g beef</li>
-                        <li>3 garlic cloves</li>
-                        <li>1 tsp coriander</li>
-                        <li>Salt and pepper</li>
-                        <li>2 bay leaves</li>
-                        <li>Cooking oil</li>
-                        <li>5 green chilies</li>
-                        <li>4 shallots</li>
-                        <li>1 tomato and 1 lime</li>
-                    </ul>
-
-                    <h3>Cooking Instructions</h3>
-                    <ol>
-                        <li>Boil beef with garlic, coriander, salt, pepper, and bay leaves until tender.</li>
-                        <li>Remove the beef and slice it thinly.</li>
-                        <li>Flatten each slice gently with a meat pounder.</li>
-                        <li>Fry the beef until lightly crispy.</li>
-                        <li>Coarsely grind green chilies, shallots, and tomato.</li>
-                        <li>Sauté the chili mixture, add lime juice, and serve over the beef.</li>
-                    </ol>
                 </div>
-            </div>
-        </article>
 
-        <!-- 4. BAKSO -->
-        <article class="recipe-card">
-            <h2>4. Bakso</h2>
-            <p class="dish-origin">Popular throughout Indonesia</p>
 
-            <div class="recipe-layout">
-                <img class="dish-photo" src="images/bakso.jpg" alt="Indonesian Bakso">
+                <div class="spice-item">
+                    <img src="images/chilies.jpg"
+                         alt="Indonesian Chilies">
 
-                <div class="recipe-content">
+                    <h3>Chilies</h3>
+
                     <p>
-                        Indonesian meatballs served in a warm and savory broth,
-                        usually accompanied by noodles and vegetables.
+                        Bring heat, color, and bold flavor
+                        to many Indonesian dishes.
                     </p>
-
-                    <h3>Ingredients</h3>
-                    <ul>
-                        <li>300 g ground beef</li>
-                        <li>100 g tapioca flour</li>
-                        <li>2 garlic cloves, minced</li>
-                        <li>1 egg white</li>
-                        <li>Salt and pepper</li>
-                        <li>Cold water and ice cubes</li>
-                        <li>Beef broth</li>
-                        <li>Noodles, celery, and fried shallots</li>
-                    </ul>
-
-                    <h3>Cooking Instructions</h3>
-                    <ol>
-                        <li>Mix ground beef, garlic, egg white, tapioca flour, salt, and pepper.</li>
-                        <li>Add a little cold water and mix until smooth and sticky.</li>
-                        <li>Shape the mixture into small meatballs.</li>
-                        <li>Cook the meatballs in hot water until they float and are cooked through.</li>
-                        <li>Prepare a savory beef broth.</li>
-                        <li>Serve the meatballs with broth, noodles, celery, and fried shallots.</li>
-                    </ol>
                 </div>
-            </div>
-        </article>
 
-        <!-- 5. NASI GORENG -->
-        <article class="recipe-card">
-            <h2>5. Nasi Goreng</h2>
-            <p class="dish-origin">Popular throughout Indonesia</p>
 
-            <div class="recipe-layout">
-                <img class="dish-photo" src="images/nasi-goreng.jpg" alt="Indonesian Fried Rice">
+                <div class="spice-item">
+                    <img src="images/coriander&cumin.jpg"
+                         alt="Coriander and Cumin">
 
-                <div class="recipe-content">
+                    <h3>Coriander & Cumin</h3>
+
                     <p>
-                        A beloved Indonesian fried rice dish seasoned
-                        with sweet soy sauce, garlic, shallots, and chili.
+                        Provide warm, earthy, and slightly nutty
+                        notes to spice blends.
                     </p>
-
-                    <h3>Ingredients</h3>
-                    <ul>
-                        <li>2 plates of cooked rice, preferably chilled</li>
-                        <li>2 shallots and 2 garlic cloves</li>
-                        <li>2 red chilies</li>
-                        <li>1 egg</li>
-                        <li>2 tbsp sweet soy sauce</li>
-                        <li>Salt and pepper</li>
-                        <li>Cooking oil</li>
-                        <li>Optional chicken, shrimp, or vegetables</li>
-                    </ul>
-
-                    <h3>Cooking Instructions</h3>
-                    <ol>
-                        <li>Blend or finely chop shallots, garlic, and chilies.</li>
-                        <li>Heat oil and sauté the spice mixture until fragrant.</li>
-                        <li>Add the egg and scramble it.</li>
-                        <li>Add chicken, shrimp, or vegetables if desired.</li>
-                        <li>Add cooked rice and sweet soy sauce.</li>
-                        <li>Stir-fry until evenly mixed, then season and serve.</li>
-                    </ol>
                 </div>
-            </div>
-        </article>
 
-        <!-- 6. BEEF SATAY -->
-        <article class="recipe-card">
-            <h2>6. Beef Satay</h2>
-            <p class="dish-origin">Popular throughout Indonesia</p>
 
-            <div class="recipe-layout">
-                <img class="dish-photo" src="images/sate-daging.jpg" alt="Indonesian Beef Satay">
+                <div class="spice-item">
+                    <img src="images/kaffir-lime-leaves.jpg"
+                         alt="Kaffir Lime Leaves">
 
-                <div class="recipe-content">
+                    <h3>Makrut Lime Leaves</h3>
+
                     <p>
-                        Skewered pieces of seasoned beef grilled over charcoal
-                        and commonly served with peanut sauce.
+                        Add a fresh citrus fragrance to soups,
+                        curries, and slow-cooked dishes.
                     </p>
-
-                    <h3>Ingredients</h3>
-                    <ul>
-                        <li>400 g beef, diced</li>
-                        <li>3 tbsp sweet soy sauce</li>
-                        <li>2 garlic cloves</li>
-                        <li>1 tsp coriander</li>
-                        <li>1 tbsp lime juice</li>
-                        <li>Salt and pepper</li>
-                        <li>Bamboo skewers</li>
-                        <li>Peanut sauce for serving</li>
-                    </ul>
-
-                    <h3>Cooking Instructions</h3>
-                    <ol>
-                        <li>Mix sweet soy sauce, garlic, coriander, lime juice, salt, and pepper.</li>
-                        <li>Add the beef and marinate for at least 30 minutes in the refrigerator.</li>
-                        <li>Thread the beef pieces onto bamboo skewers.</li>
-                        <li>Grill over medium heat, turning regularly.</li>
-                        <li>Cook until the beef is thoroughly cooked.</li>
-                        <li>Serve with peanut sauce and extra sweet soy sauce.</li>
-                    </ol>
                 </div>
+
             </div>
-        </article>
 
-    </div>
+        </section>
 
-    <!-- RECIPE FOOTER -->
-    <div class="kitchen-footer">
-        <p>Made with love, from Indonesia to you. 💜</p>
-        <p>— Hana's Little Indonesian Kitchen —</p>
-    </div>
 
-    <p class="kitchen-ending">
-        Every dish tells a story. Every spice carries a memory. 💜
-    </p>
+        <!-- =================================
+             5. BASIC PRINCIPLES
+        ================================== -->
 
-</section>
+        <section class="kitchen-intro">
 
-    <script src="script.js"></script>
-</body>
-</html>
+            <h2>Basic Principles of Indonesian Cooking 🍳</h2>
+
+            <p>
+                Understanding a few basic techniques helps explain
+                why Indonesian food has such complex flavors.
+            </p>
+
+            <div class="principle-grid">
+
+                <div class="principle-item">
+                    <h3>1. Bumbu Halus</h3>
+                    <p>
+                        A mixture of ground spices, usually made with
+                        a mortar and pestle or a blender.
+                    </p>
+                </div>
+
+                <div class="principle-item">
+                    <h3>2. Sautéing the Spices</h3>
+                    <p>
+                        Ground spices are cooked in oil until fragrant
+                        and properly cooked.
+                    </p>
+                </div>
+
+                <div class="principle-item">
+                    <h3>3. Layering Flavors</h3>
+                    <p>
+                        Ingredients are added in stages so their
+                        flavors can develop and combine.
+                    </p>
+                </div>
+
+                <div class="principle-item">
+                    <h3>4. Slow Cooking</h3>
+                    <p>
+                        Some dishes are simmered slowly to soften
+                        the meat and allow the spices to penetrate.
+                    </p>
+                </div>
+
+                <div class="principle-item">
+                    <h3>5. Balancing Flavors</h3>
+                    <p>
+                        Sweet, salty, sour, spicy, and savory flavors
+                        are balanced to create a harmonious dish.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             6. RECIPE INTRODUCTION
+        ================================== -->
+
+        <div class="recipe-intro">
+
+            <h2>Discover Indonesian Flavors 🍜</h2>
+
+            <p>
+                Indonesian food is rich in spices, textures, and traditions.
+                Every dish tells a story about its region and culture.
+                Here are six beloved dishes you can explore and try!
+            </p>
+
+        </div>
+
+
+        <!-- =================================
+             7. RECIPE COLLECTION
+        ================================== -->
+
+        <div class="recipe-list">
+
+
+            <!-- 1. MIE ACEH -->
+
+            <article class="recipe-card">
+
+                <h2>1. Mie Aceh</h2>
+
+                <p class="dish-origin">Aceh, Sumatra</p>
+
+                <div class="recipe-layout">
+
+                    <img class="dish-photo"
+                         src="images/mie-aceh.jpg"
+                         alt="Mie Aceh">
+
+                    <div class="recipe-content">
+
+                        <p>
+                            A spicy noodle dish cooked with aromatic
+                            Acehnese spices. It can be served fried
+                            or with a rich curry-like broth.
+                        </p>
+
+                        <h3>Ingredients</h3>
+
+                        <ul>
+                            <li>250 g yellow noodles</li>
+                            <li>150 g beef or chicken, sliced</li>
+                            <li>3 shallots and 2 garlic cloves</li>
+                            <li>2 red chilies</li>
+                            <li>1 tsp curry powder</li>
+                            <li>1 tomato, sliced</li>
+                            <li>Soy sauce, salt, and cooking oil</li>
+                            <li>Cabbage and bean sprouts</li>
+                        </ul>
+
+                        <h3>Cooking Instructions</h3>
+
+                        <ol>
+                            <li>Blend shallots, garlic, and chilies into a spice paste.</li>
+                            <li>Sauté the paste until fragrant, then add curry powder.</li>
+                            <li>Add the meat and cook until tender.</li>
+                            <li>Add tomatoes and vegetables.</li>
+                            <li>Add noodles and season with soy sauce and salt.</li>
+                            <li>Stir-fry until everything is well combined, then serve.</li>
+                        </ol>
+
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- 2. BEEF RENDANG -->
+
+            <article class="recipe-card">
+
+                <h2>2. Beef Rendang</h2>
+
+                <p class="dish-origin">West Sumatra</p>
+
+                <div class="recipe-layout">
+
+                    <img class="dish-photo"
+                         src="images/rendang.jpg"
+                         alt="Beef Rendang">
+
+                    <div class="recipe-content">
+
+                        <p>
+                            A famous Minangkabau dish made by slowly
+                            cooking beef in coconut milk and a rich
+                            mixture of spices.
+                        </p>
+
+                        <h3>Ingredients</h3>
+
+                        <ul>
+                            <li>500 g beef, cut into chunks</li>
+                            <li>500 ml coconut milk</li>
+                            <li>5 shallots and 3 garlic cloves</li>
+                            <li>4 red chilies</li>
+                            <li>1 piece of galangal</li>
+                            <li>2 stalks of lemongrass</li>
+                            <li>Turmeric, ginger, and coriander</li>
+                            <li>Makrut lime leaves</li>
+                            <li>Salt to taste</li>
+                        </ul>
+
+                        <h3>Cooking Instructions</h3>
+
+                        <ol>
+                            <li>Blend shallots, garlic, chilies, turmeric, ginger, and coriander.</li>
+                            <li>Sauté the spice paste until fragrant.</li>
+                            <li>Add beef, coconut milk, lemongrass, galangal, and lime leaves.</li>
+                            <li>Cook over low heat while stirring occasionally.</li>
+                            <li>Continue cooking until the sauce thickens and the beef becomes tender.</li>
+                            <li>Cook until the spices coat the beef and the color becomes dark brown.</li>
+                        </ol>
+
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- 3. DENDENG BATOKOK -->
+
+            <article class="recipe-card">
+
+                <h2>3. Dendeng Batokok</h2>
+
+                <p class="dish-origin">West Sumatra</p>
+
+                <div class="recipe-layout">
+
+                    <img class="dish-photo"
+                         src="images/dendeng-batokok.jpg"
+                         alt="Dendeng Batokok">
+
+                    <div class="recipe-content">
+
+                        <p>
+                            Thin slices of beef that are boiled,
+                            flattened, and fried, then served with
+                            a spicy chili topping.
+                        </p>
+
+                        <h3>Ingredients</h3>
+
+                        <ul>
+                            <li>400 g beef</li>
+                            <li>3 garlic cloves</li>
+                            <li>1 tsp coriander</li>
+                            <li>Salt and pepper</li>
+                            <li>2 bay leaves</li>
+                            <li>Cooking oil</li>
+                            <li>5 green chilies</li>
+                            <li>4 shallots</li>
+                            <li>1 tomato and 1 lime</li>
+                        </ul>
+
+                        <h3>Cooking Instructions</h3>
+
+                        <ol>
+                            <li>Boil beef with garlic, coriander, salt, pepper, and bay leaves until tender.</li>
+                            <li>Remove the beef and slice it thinly.</li>
+                            <li>Flatten each slice gently with a meat pounder.</li>
+                            <li>Fry the beef until lightly crispy.</li>
+                            <li>Coarsely grind green chilies, shallots, and tomato.</li>
+                            <li>Sauté the chili mixture, add lime juice, and serve over the beef.</li>
+                        </ol>
+
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- 4. BAKSO -->
+
+            <article class="recipe-card">
+
+                <h2>4. Bakso</h2>
+
+                <p class="dish-origin">Popular throughout Indonesia</p>
+
+                <div class="recipe-layout">
+
+                    <img class="dish-photo"
+                         src="images/bakso.jpg"
+                         alt="Indonesian Bakso">
+
+                    <div class="recipe-content">
+
+                        <p>
+                            Indonesian meatballs served in a warm
+                            and savory broth, usually accompanied
+                            by noodles and vegetables.
+                        </p>
+
+                        <h3>Ingredients</h3>
+
+                        <ul>
+                            <li>300 g ground beef</li>
+                            <li>100 g tapioca flour</li>
+                            <li>2 garlic cloves, minced</li>
+                            <li>1 egg white</li>
+                            <li>Salt and pepper</li>
+                            <li>Cold water and ice cubes</li>
+                            <li>Beef broth</li>
+                            <li>Noodles, celery, and fried shallots</li>
+                        </ul>
+
+                        <h3>Cooking Instructions</h3>
+
+                        <ol>
+                            <li>Mix ground beef, garlic, egg white, tapioca flour, salt, and pepper.</li>
+                            <li>Add a little cold water and mix until smooth and sticky.</li>
+                            <li>Shape the mixture into small meatballs.</li>
+                            <li>Cook the meatballs in hot water until they float and are cooked through.</li>
+                            <li>Prepare a savory beef broth.</li>
+                            <li>Serve the meatballs with broth, noodles, celery, and fried shallots.</li>
+                        </ol>
+
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- 5. NASI GORENG -->
+
+            <article class="recipe-card">
+
+                <h2>5. Nasi Goreng</h2>
+
+                <p class="dish-origin">Popular throughout Indonesia</p>
+
+                <div class="recipe-layout">
+
+                    <img class="dish-photo"
+                         src="images/nasi-goreng.jpg"
+                         alt="Indonesian Fried Rice">
+
+                    <div class="recipe-content">
+
+                        <p>
+                            A beloved Indonesian fried rice dish
+                            seasoned with sweet soy sauce, garlic,
+                            shallots, and chili.
+                        </p>
+
+                        <h3>Ingredients</h3>
+
+                        <ul>
+                            <li>2 plates of cooked rice, preferably chilled</li>
+                            <li>2 shallots and 2 garlic cloves</li>
+                            <li>2 red chilies</li>
+                            <li>1 egg</li>
+                            <li>2 tbsp sweet soy sauce</li>
+                            <li>Salt and pepper</li>
+                            <li>Cooking oil</li>
+                            <li>Optional chicken, shrimp, or vegetables</li>
+                        </ul>
+
+                        <h3>Cooking Instructions</h3>
+
+                        <ol>
+                            <li>Blend or finely chop shallots, garlic, and chilies.</li>
+                            <li>Heat oil and sauté the spice mixture until fragrant.</li>
+                            <li>Add the egg and scramble it.</li>
+                            <li>Add chicken, shrimp, or vegetables if desired.</li>
+                            <li>Add cooked rice and sweet soy sauce.</li>
+                            <li>Stir-fry until evenly mixed, then season and serve.</li>
+                        </ol>
+
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- 6. BEEF SATAY -->
+
+            <article class="recipe-card">
+
+                <h2>6. Beef Satay</h2>
+
+                <p class="dish-origin">Popular throughout Indonesia</p>
+
+                <div class="recipe-layout">
+
+                    <img class="dish-photo"
+                         src="images/sate-daging.jpg"
+                         alt="Indonesian Beef Satay">
+
+                    <div class="recipe-content">
+
+                        <p>
+                            Skewered pieces of seasoned beef grilled
+                            over charcoal and commonly served
+                            with peanut sauce.
+                        </p>
+
+                        <h3>Ingredients</h3>
+
+                        <ul>
+                            <li>400 g beef, diced</li>
+                            <li>3 tbsp sweet soy sauce</li>
+                            <li>2 garlic cloves</li>
+                            <li>1 tsp coriander</li>
+                            <li>1 tbsp lime juice</li>
+                            <li>Salt and pepper</li>
+                            <li>Bamboo skewers</li>
+                            <li>Peanut sauce for serving</li>
+                        </ul>
+
+                        <h3>Cooking Instructions</h3>
+
+                        <ol>
+                            <li>Mix sweet soy sauce, garlic, coriander, lime juice, salt, and pepper.</li>
+                            <li>Add the beef and marinate for at least 30 minutes in the refrigerator.</li>
+                            <li>Thread the beef pieces onto bamboo skewers.</li>
+                            <li>Grill over medium heat, turning regularly.</li>
+                            <li>Cook until the beef is thoroughly cooked.</li>
+                            <li>Serve with peanut sauce and extra sweet soy sauce.</li>
+                        </ol>
+
+                    </div>
