@@ -594,3 +594,115 @@ footer,
         height: 190px;
     }
 }
+/* =================================
+   FLOATING DOGGIES AND KITTIES
+================================= */
+
+.floating-pets {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.pet {
+    position: absolute;
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+    animation: floating 5s ease-in-out infinite;
+}
+
+/* DOGGY POSITIONS */
+
+.dog-one {
+    top: 15%;
+    left: 3%;
+    animation-delay: 0s;
+}
+
+.dog-two {
+    top: 55%;
+    right: 4%;
+    animation-delay: 1.5s;
+}
+
+.dog-three {
+    bottom: 8%;
+    left: 12%;
+    animation-delay: 3s;
+}
+
+/* KITTY POSITIONS */
+
+.kitty-one {
+    top: 30%;
+    right: 8%;
+    animation-delay: 0.8s;
+}
+
+.kitty-two {
+    bottom: 15%;
+    right: 20%;
+    animation-delay: 2s;
+}
+
+.kitty-three {
+    top: 65%;
+    left: 3%;
+    animation-delay: 3.5s;
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-25px) rotate(5deg);
+    }
+}
+
+/* MOBILE SCREEN */
+
+@media (max-width: 600px) {
+
+    .pet {
+        width: 65px;
+    }
+
+    .dog-one {
+        top: 12%;
+        left: 2%;
+    }
+
+    .dog-two {
+        top: 50%;
+        right: 1%;
+    }
+
+    .dog-three {
+        bottom: 5%;
+        left: 5%;
+    }
+
+    .kitty-one {
+        top: 28%;
+        right: 2%;
+    }
+
+    .kitty-two {
+        bottom: 12%;
+        right: 10%;
+    }
+
+    .kitty-three {
+        top: 65%;
+        left: 1%;
+    }
+}
