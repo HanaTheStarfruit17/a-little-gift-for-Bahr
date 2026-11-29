@@ -12,7 +12,18 @@
 
     <p>A little corner of the internet, made just for you.</p>
 
-    <button>Open Your Gift</button>
+    <button onclick="openGift()">Open Your Gift</button>
+
+<p id="gift-message" style="display: none;">
+    Surprise! Happy birthday, Bahar! 🌙
+    I hope your wishes come true.
+</p>
+
+<script>
+    function openGift() {
+        document.getElementById("gift-message").style.display = "block";
+    }
+</script>
 
 </body>
 </html>
