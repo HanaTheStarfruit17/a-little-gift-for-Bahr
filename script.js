@@ -1,4 +1,14 @@
+function playMusic() {
+    const music = document.getElementById("background-music");
+
+    if (music) {
+        music.volume = 0.4;
+        music.play();
+    }
+}
 function startGift() {
+    playMusic();
+
     document.getElementById("home").classList.add("hidden");
 
     setTimeout(function() {
