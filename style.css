@@ -706,3 +706,119 @@ footer,
         left: 1%;
     }
 }
+/* Falling Sakura Petals */
+.sakura-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 20;
+}
+
+.sakura-container span {
+    position: absolute;
+    top: -50px;
+    display: block;
+    font-size: 20px;
+    opacity: 0;
+    animation: sakura-fall linear infinite;
+}
+
+.sakura-container span:nth-child(1) {
+    left: 5%;
+    animation-duration: 10s;
+    animation-delay: 0s;
+}
+
+.sakura-container span:nth-child(2) {
+    left: 15%;
+    animation-duration: 13s;
+    animation-delay: 2s;
+}
+
+.sakura-container span:nth-child(3) {
+    left: 25%;
+    animation-duration: 11s;
+    animation-delay: 4s;
+}
+
+.sakura-container span:nth-child(4) {
+    left: 35%;
+    animation-duration: 14s;
+    animation-delay: 1s;
+}
+
+.sakura-container span:nth-child(5) {
+    left: 45%;
+    animation-duration: 12s;
+    animation-delay: 5s;
+}
+
+.sakura-container span:nth-child(6) {
+    left: 55%;
+    animation-duration: 10s;
+    animation-delay: 3s;
+}
+
+.sakura-container span:nth-child(7) {
+    left: 65%;
+    animation-duration: 15s;
+    animation-delay: 2s;
+}
+
+.sakura-container span:nth-child(8) {
+    left: 75%;
+    animation-duration: 11s;
+    animation-delay: 6s;
+}
+
+.sakura-container span:nth-child(9) {
+    left: 85%;
+    animation-duration: 13s;
+    animation-delay: 1s;
+}
+
+.sakura-container span:nth-child(10) {
+    left: 95%;
+    animation-duration: 12s;
+    animation-delay: 4s;
+}
+
+.sakura-container span:nth-child(11) {
+    left: 40%;
+    animation-duration: 16s;
+    animation-delay: 7s;
+}
+
+.sakura-container span:nth-child(12) {
+    left: 80%;
+    animation-duration: 14s;
+    animation-delay: 8s;
+}
+
+@keyframes sakura-fall {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.9;
+    }
+
+    50% {
+        transform: translateY(50vh) translateX(40px) rotate(180deg);
+    }
+
+    90% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(105vh) translateX(-30px) rotate(360deg);
+        opacity: 0;
+    }
+}
